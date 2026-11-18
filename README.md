@@ -4,7 +4,7 @@
 
 - 🎓 MSc Advanced Computer Science, Cardiff Metropolitan University (dissertation on fine-tuning large language models)
 - 🚀 Previously founded and ran website : Futuregaming.io for two years, using data to grow user engagement by 60%
-- 🔎 Looking for entry-level **Data, MI or Insight Analyst** roles in Cardiff, Bristol or remote
+- 🔎 Looking for entry-level **Data, ML or Insight Analyst** roles in Cardiff, Bristol or remote
 - 📫 [LinkedIn](https://www.linkedin.com/in/itsnikkhill/) · itsnikkhill@gmail.com
 
 ---
