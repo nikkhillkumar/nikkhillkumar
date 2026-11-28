@@ -1,10 +1,10 @@
 # Hi, I'm Nikhil 👋
 
-**Data Analyst** based in Cardiff, UK. I turn messy business data into clear KPIs, dashboards and recommendations.
+**Data Analyst** based in Chandigarh, India. I turn messy business data into clear KPIs, dashboards and recommendations.
 
-- 🎓 MSc Advanced Computer Science, Cardiff Metropolitan University (dissertation on fine-tuning large language models)
-- 🚀 Previously founded and ran website : Futuregaming.io for two years, using data to grow user engagement by 60%
-- 🔎 Looking for entry-level **Data, ML or Insight Analyst** roles in Cardiff, Bristol or remote
+- 🎓 MSc Advanced Computer Science (Distinction), Cardiff Metropolitan University, UK (dissertation on fine-tuning large language models)
+- 🚀 Previously founded and ran Futuregaming.io, a gaming website I grew to 100K+ monthly visitors, tracking performance in Google Analytics and Search Console
+- 🔎 Looking for entry-level **Data Analyst or Business Analyst** roles across India (open to relocation) or remote
 - 📫 [LinkedIn](https://www.linkedin.com/in/itsnikkhill/) · itsnikkhill@gmail.com
 
 ---
@@ -20,6 +20,6 @@
 
 ## Toolkit
 
-**Analysis & BI:** SQL (PostgreSQL, MySQL) · Power BI (DAX) · Tableau · Excel · Google Analytics
+**Analysis & BI:** SQL (PostgreSQL, MySQL) · Power BI (DAX) · Excel · Google Analytics · Search Console
 **Python:** Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn · Jupyter
 **Other:** Git · REST APIs · LLM fine-tuning
